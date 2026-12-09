@@ -1,0 +1,7 @@
+build/
+.pio/
+*.exe
+*.o
+*.obj
+*.pdb
+.vscode/
